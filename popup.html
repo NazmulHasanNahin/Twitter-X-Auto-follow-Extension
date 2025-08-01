@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Twitter Auto Follow by NAHIN</title>
+  <style>
+    body {
+      width: 220px;
+      font-family: Arial, sans-serif;
+      padding: 15px;
+      text-align: center;
+    }
+    input, button {
+      padding: 8px;
+      margin-top: 10px;
+      width: 90%;
+      font-size: 16px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background-color: #1da1f2;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:disabled {
+      background-color: #888;
+      cursor: not-allowed;
+    }
+  </style>
+</head>
+<body>
+  <h3>Set Max Follow</h3>
+  <input id="limitInput" type="number" min="1" max="50" value="15" />
+  <br />
+  <button id="startBtn">Start Follow</button>
+  <button id="stopBtn" style="background-color:#e0245e; margin-top:8px;">Stop</button>
+  <p id="status"></p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

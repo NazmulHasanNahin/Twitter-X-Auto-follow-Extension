@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Twitter Auto Follow with Limit by NAHIN",
+  "version": "1.1",
+  "description": "Auto follow Twitter users with user-set limit.",
+  "permissions": ["storage", "scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "icon":"icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.twitter.com/*", "*://*.x.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
